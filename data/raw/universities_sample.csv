@@ -1,0 +1,2089 @@
+univ_id,univ_name,country,program,level,tuition_usd,deadline,language,acceptance_rate,scholarship_tags,description,qs_ranking,research_output,living_cost_monthly,visa_difficulty,avg_class_size,employment_rate_6mo
+uk-001,Oxford University,UK,Computer Science,bachelors,20480,2026-07-30,English,0.35,merit_based,"The Computer Science program at Oxford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",197.0,Good,1662,Moderate,70,0.7
+uk-002,Oxford University,UK,Computer Science,masters,33026,2026-03-18,English,0.35,"commonwealth,merit_based","The Computer Science program at Oxford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",48.0,Good,1903,Moderate,32,0.84
+uk-003,Oxford University,UK,Data Science,bachelors,23982,2026-07-30,English,0.32,"merit_based,need_based","The Data Science program at Oxford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",129.0,Medium,2125,Challenging,62,0.72
+uk-004,Oxford University,UK,Data Science,masters,29856,2026-05-30,English,0.29,"commonwealth,merit_based","The Data Science program at Oxford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",57.0,High,1672,Challenging,44,0.87
+uk-005,Oxford University,UK,Renewable Energy,bachelors,24658,2026-03-06,English,0.18,"need_based,merit_based","The Renewable Energy program at Oxford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",450.0,Good,1450,Moderate,16,0.83
+uk-006,Oxford University,UK,Renewable Energy,masters,18242,2026-09-03,English,0.36,"merit_based,need_based,commonwealth","The Renewable Energy program at Oxford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1498,Easy,34,0.95
+uk-007,Oxford University,UK,Business Analytics,bachelors,25777,2026-10-31,English,0.4,"need_based,merit_based","The Business Analytics program at Oxford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",376.0,High,1251,Easy,76,0.8
+uk-008,Oxford University,UK,Business Analytics,masters,24946,2026-09-12,English,0.31,merit_based,"The Business Analytics program at Oxford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,1945,Easy,43,0.92
+uk-009,Cambridge University,UK,Computer Science,bachelors,21415,2026-09-20,English,0.17,merit_based,"The Computer Science program at Cambridge University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Very High,2389,Moderate,42,0.93
+uk-010,Cambridge University,UK,Computer Science,masters,32950,2026-01-03,English,0.08,"merit_based,need_based","The Computer Science program at Cambridge University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1237,Moderate,40,0.9
+uk-011,Cambridge University,UK,Data Science,bachelors,24248,2026-08-10,English,0.43,"need_based,merit_based","The Data Science program at Cambridge University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",277.0,Medium,2191,Challenging,33,0.88
+uk-012,Cambridge University,UK,Data Science,masters,20214,2026-08-30,English,0.24,merit_based,"The Data Science program at Cambridge University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",247.0,Very High,2325,Moderate,70,0.93
+uk-013,Cambridge University,UK,Renewable Energy,bachelors,27832,2026-06-11,English,0.24,merit_based,"The Renewable Energy program at Cambridge University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",73.0,Very High,1214,Easy,30,0.75
+uk-014,Cambridge University,UK,Renewable Energy,masters,33213,2026-05-29,English,0.08,merit_based,"The Renewable Energy program at Cambridge University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1459,Challenging,16,0.73
+uk-015,Cambridge University,UK,Business Analytics,bachelors,28608,2026-03-18,English,0.35,"need_based,merit_based","The Business Analytics program at Cambridge University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",127.0,Good,2061,Easy,66,0.89
+uk-016,Cambridge University,UK,Business Analytics,masters,28306,2026-02-26,English,0.12,"need_based,merit_based","The Business Analytics program at Cambridge University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",158.0,Good,1322,Easy,26,0.92
+uk-017,Imperial College London,UK,Computer Science,bachelors,18561,2026-11-07,English,0.13,"merit_based,need_based,commonwealth","The Computer Science program at Imperial College London offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",103.0,Very High,962,Easy,47,0.87
+uk-018,Imperial College London,UK,Computer Science,masters,26690,2026-11-15,English,0.3,merit_based,"The Computer Science program at Imperial College London offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,1928,Challenging,55,0.81
+uk-019,Imperial College London,UK,Data Science,bachelors,18388,2026-07-27,English,0.28,"need_based,merit_based","The Data Science program at Imperial College London offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",397.0,Medium,1661,Easy,77,0.72
+uk-020,Imperial College London,UK,Data Science,masters,25503,2026-04-15,English,0.07,"merit_based,commonwealth","The Data Science program at Imperial College London offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,1153,Easy,59,0.84
+uk-021,Imperial College London,UK,Renewable Energy,bachelors,26838,2026-01-13,English,0.42,"merit_based,need_based,commonwealth","The Renewable Energy program at Imperial College London offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",83.0,Very High,928,Moderate,64,0.71
+uk-022,Imperial College London,UK,Renewable Energy,masters,34196,2026-10-06,English,0.24,"need_based,commonwealth,merit_based","The Renewable Energy program at Imperial College London offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1376,Challenging,64,0.73
+uk-023,Imperial College London,UK,Business Analytics,bachelors,30174,2026-02-08,English,0.39,"need_based,commonwealth,merit_based","The Business Analytics program at Imperial College London offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",219.0,Very High,2037,Challenging,44,0.74
+uk-024,Imperial College London,UK,Business Analytics,masters,21105,2026-11-13,English,0.15,"merit_based,need_based","The Business Analytics program at Imperial College London offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1073,Challenging,58,0.72
+uk-025,UCL,UK,Computer Science,bachelors,19458,2026-11-09,English,0.14,merit_based,"The Computer Science program at UCL offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",388.0,High,1378,Easy,61,0.71
+uk-026,UCL,UK,Computer Science,masters,31746,2026-02-01,English,0.08,merit_based,"The Computer Science program at UCL offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",87.0,Medium,1610,Easy,25,0.93
+uk-027,UCL,UK,Data Science,bachelors,24341,2026-02-03,English,0.16,"merit_based,need_based","The Data Science program at UCL offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,2119,Moderate,50,0.76
+uk-028,UCL,UK,Data Science,masters,27717,2026-01-25,English,0.05,"merit_based,commonwealth","The Data Science program at UCL offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",105.0,Very High,2474,Moderate,63,0.75
+uk-029,UCL,UK,Renewable Energy,bachelors,32066,2026-02-02,English,0.44,merit_based,"The Renewable Energy program at UCL offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,899,Moderate,28,0.94
+uk-030,UCL,UK,Renewable Energy,masters,21278,2026-09-07,English,0.42,merit_based,"The Renewable Energy program at UCL offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",492.0,Medium,1543,Easy,48,0.86
+uk-031,UCL,UK,Business Analytics,bachelors,20036,2026-08-22,English,0.23,"merit_based,need_based","The Business Analytics program at UCL offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",200.0,Very High,1900,Easy,38,0.89
+uk-032,UCL,UK,Business Analytics,masters,31842,2026-09-04,English,0.22,merit_based,"The Business Analytics program at UCL offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1581,Challenging,28,0.93
+uk-033,Edinburgh University,UK,Computer Science,bachelors,27031,2026-08-03,English,0.44,"need_based,commonwealth,merit_based","The Computer Science program at Edinburgh University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",164.0,Very High,1844,Moderate,27,0.94
+uk-034,Edinburgh University,UK,Computer Science,masters,22360,2026-10-10,English,0.16,"merit_based,need_based,commonwealth","The Computer Science program at Edinburgh University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1995,Challenging,15,0.85
+uk-035,Edinburgh University,UK,Data Science,bachelors,19791,2026-03-22,English,0.39,"merit_based,need_based","The Data Science program at Edinburgh University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",71.0,High,814,Challenging,36,0.74
+uk-036,Edinburgh University,UK,Data Science,masters,25541,2026-07-16,English,0.3,merit_based,"The Data Science program at Edinburgh University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",81.0,Medium,2135,Easy,73,0.76
+uk-037,Edinburgh University,UK,Renewable Energy,bachelors,19174,2026-03-21,English,0.14,"need_based,merit_based","The Renewable Energy program at Edinburgh University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",204.0,Medium,2055,Moderate,71,0.91
+uk-038,Edinburgh University,UK,Renewable Energy,masters,18687,2026-02-13,English,0.38,"commonwealth,merit_based","The Renewable Energy program at Edinburgh University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",248.0,High,1187,Moderate,37,0.86
+uk-039,Edinburgh University,UK,Business Analytics,bachelors,26825,2026-05-23,English,0.35,merit_based,"The Business Analytics program at Edinburgh University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",98.0,High,1158,Moderate,42,0.82
+uk-040,Edinburgh University,UK,Business Analytics,masters,27864,2026-04-15,English,0.16,merit_based,"The Business Analytics program at Edinburgh University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",418.0,Very High,2360,Easy,18,0.77
+usa-041,MIT,USA,Computer Science,bachelors,59617,2026-01-10,English,0.15,merit_based,"The Computer Science program at MIT offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,2423,Moderate,52,0.88
+usa-042,MIT,USA,Computer Science,masters,33939,2026-11-15,English,0.29,"merit_based,need_based","The Computer Science program at MIT offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,960,Moderate,22,0.91
+usa-043,MIT,USA,Data Science,bachelors,47846,2026-07-22,English,0.13,merit_based,"The Data Science program at MIT offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",319.0,High,1965,Easy,59,0.93
+usa-044,MIT,USA,Data Science,masters,31766,2026-02-02,English,0.26,"need_based,merit_based","The Data Science program at MIT offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",482.0,Very High,939,Challenging,20,0.71
+usa-045,MIT,USA,Renewable Energy,bachelors,38890,2026-04-29,English,0.23,merit_based,"The Renewable Energy program at MIT offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,2318,Moderate,59,0.85
+usa-046,MIT,USA,Renewable Energy,masters,53162,2026-10-16,English,0.16,"need_based,merit_based","The Renewable Energy program at MIT offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,1052,Challenging,54,0.81
+usa-047,MIT,USA,Business Analytics,bachelors,40120,2026-05-07,English,0.38,merit_based,"The Business Analytics program at MIT offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",301.0,Good,902,Easy,47,0.83
+usa-048,MIT,USA,Business Analytics,masters,37580,2026-11-10,English,0.25,"need_based,merit_based","The Business Analytics program at MIT offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",233.0,High,928,Easy,17,0.83
+usa-049,Stanford University,USA,Computer Science,bachelors,48326,2026-09-30,English,0.39,"merit_based,need_based","The Computer Science program at Stanford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",239.0,Very High,1341,Easy,37,0.76
+usa-050,Stanford University,USA,Computer Science,masters,36717,2026-11-12,English,0.24,merit_based,"The Computer Science program at Stanford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,2085,Moderate,70,0.78
+usa-051,Stanford University,USA,Data Science,bachelors,36879,2026-05-11,English,0.14,merit_based,"The Data Science program at Stanford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",328.0,Very High,1164,Easy,80,0.76
+usa-052,Stanford University,USA,Data Science,masters,48976,2026-08-21,English,0.27,merit_based,"The Data Science program at Stanford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",21.0,High,1288,Easy,52,0.84
+usa-053,Stanford University,USA,Renewable Energy,bachelors,58302,2026-06-11,English,0.29,merit_based,"The Renewable Energy program at Stanford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",390.0,High,2472,Challenging,32,0.82
+usa-054,Stanford University,USA,Renewable Energy,masters,35996,2026-04-25,English,0.34,merit_based,"The Renewable Energy program at Stanford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",85.0,Very High,2476,Challenging,51,0.88
+usa-055,Stanford University,USA,Business Analytics,bachelors,39426,2026-01-22,English,0.29,merit_based,"The Business Analytics program at Stanford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",365.0,Very High,1977,Moderate,20,0.83
+usa-056,Stanford University,USA,Business Analytics,masters,57710,2026-03-15,English,0.29,"need_based,merit_based","The Business Analytics program at Stanford University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,1353,Challenging,80,0.86
+usa-057,Harvard University,USA,Computer Science,bachelors,55837,2026-11-16,English,0.08,merit_based,"The Computer Science program at Harvard University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Good,1513,Easy,40,0.82
+usa-058,Harvard University,USA,Computer Science,masters,42041,2026-05-09,English,0.16,merit_based,"The Computer Science program at Harvard University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,1811,Easy,24,0.83
+usa-059,Harvard University,USA,Data Science,bachelors,53627,2026-07-30,English,0.11,merit_based,"The Data Science program at Harvard University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Very High,2221,Moderate,66,0.92
+usa-060,Harvard University,USA,Data Science,masters,41484,2026-07-15,English,0.31,merit_based,"The Data Science program at Harvard University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1450,Challenging,34,0.7
+usa-061,Harvard University,USA,Renewable Energy,bachelors,34244,2026-09-08,English,0.32,merit_based,"The Renewable Energy program at Harvard University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",199.0,High,1738,Challenging,35,0.91
+usa-062,Harvard University,USA,Renewable Energy,masters,51726,2026-07-31,English,0.32,"merit_based,need_based","The Renewable Energy program at Harvard University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",450.0,High,1123,Challenging,70,0.72
+usa-063,Harvard University,USA,Business Analytics,bachelors,50748,2026-09-11,English,0.43,"merit_based,need_based","The Business Analytics program at Harvard University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Good,2450,Moderate,42,0.84
+usa-064,Harvard University,USA,Business Analytics,masters,59892,2026-04-13,English,0.25,merit_based,"The Business Analytics program at Harvard University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",459.0,High,1978,Challenging,30,0.72
+usa-065,UC Berkeley,USA,Computer Science,bachelors,58481,2026-08-26,English,0.12,merit_based,"The Computer Science program at UC Berkeley offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",411.0,High,2234,Challenging,62,0.74
+usa-066,UC Berkeley,USA,Computer Science,masters,58526,2026-02-07,English,0.18,"merit_based,need_based","The Computer Science program at UC Berkeley offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",396.0,High,1912,Moderate,29,0.82
+usa-067,UC Berkeley,USA,Data Science,bachelors,53968,2026-05-03,English,0.14,"merit_based,need_based","The Data Science program at UC Berkeley offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Good,2409,Challenging,69,0.77
+usa-068,UC Berkeley,USA,Data Science,masters,49866,2026-01-09,English,0.26,"need_based,merit_based","The Data Science program at UC Berkeley offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",82.0,High,1452,Easy,28,0.74
+usa-069,UC Berkeley,USA,Renewable Energy,bachelors,40776,2026-11-03,English,0.22,"need_based,merit_based","The Renewable Energy program at UC Berkeley offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",272.0,Very High,1554,Challenging,64,0.74
+usa-070,UC Berkeley,USA,Renewable Energy,masters,57288,2025-12-18,English,0.19,merit_based,"The Renewable Energy program at UC Berkeley offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",143.0,High,1890,Easy,54,0.88
+usa-071,UC Berkeley,USA,Business Analytics,bachelors,47507,2026-11-18,English,0.08,merit_based,"The Business Analytics program at UC Berkeley offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,High,1837,Easy,31,0.86
+usa-072,UC Berkeley,USA,Business Analytics,masters,41751,2026-07-24,English,0.06,merit_based,"The Business Analytics program at UC Berkeley offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",338.0,Good,2282,Challenging,70,0.88
+usa-073,Carnegie Mellon,USA,Computer Science,bachelors,49992,2026-11-07,English,0.13,"need_based,merit_based","The Computer Science program at Carnegie Mellon offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",51.0,Very High,1571,Challenging,80,0.93
+usa-074,Carnegie Mellon,USA,Computer Science,masters,57699,2026-03-24,English,0.26,"merit_based,need_based","The Computer Science program at Carnegie Mellon offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",190.0,Good,2116,Challenging,73,0.86
+usa-075,Carnegie Mellon,USA,Data Science,bachelors,40649,2026-05-01,English,0.25,merit_based,"The Data Science program at Carnegie Mellon offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",176.0,Very High,1562,Challenging,30,0.83
+usa-076,Carnegie Mellon,USA,Data Science,masters,31778,2026-06-11,English,0.24,merit_based,"The Data Science program at Carnegie Mellon offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,2181,Challenging,16,0.71
+usa-077,Carnegie Mellon,USA,Renewable Energy,bachelors,32044,2026-07-08,English,0.05,"merit_based,need_based","The Renewable Energy program at Carnegie Mellon offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,2496,Challenging,25,0.89
+usa-078,Carnegie Mellon,USA,Renewable Energy,masters,48605,2026-10-28,English,0.33,"merit_based,need_based","The Renewable Energy program at Carnegie Mellon offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1833,Easy,70,0.84
+usa-079,Carnegie Mellon,USA,Business Analytics,bachelors,53903,2026-10-13,English,0.36,merit_based,"The Business Analytics program at Carnegie Mellon offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",437.0,Very High,1008,Easy,40,0.87
+usa-080,Carnegie Mellon,USA,Business Analytics,masters,50198,2026-09-24,English,0.44,merit_based,"The Business Analytics program at Carnegie Mellon offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1854,Easy,41,0.81
+can-081,University of Toronto,Canada,Computer Science,bachelors,20659,2026-08-08,English,0.37,"commonwealth,merit_based","The Computer Science program at University of Toronto offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,1943,Easy,72,0.84
+can-082,University of Toronto,Canada,Computer Science,masters,23263,2026-09-02,English,0.16,merit_based,"The Computer Science program at University of Toronto offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",435.0,Good,1237,Easy,53,0.89
+can-083,University of Toronto,Canada,Data Science,bachelors,23601,2026-05-18,English,0.44,"commonwealth,merit_based","The Data Science program at University of Toronto offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",319.0,Medium,1131,Easy,71,0.83
+can-084,University of Toronto,Canada,Data Science,masters,26547,2026-04-26,English,0.2,"merit_based,need_based","The Data Science program at University of Toronto offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,1993,Moderate,27,0.71
+can-085,University of Toronto,Canada,Renewable Energy,bachelors,19535,2026-01-24,English,0.3,merit_based,"The Renewable Energy program at University of Toronto offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",254.0,High,832,Challenging,24,0.93
+can-086,University of Toronto,Canada,Renewable Energy,masters,27127,2026-02-05,English,0.06,"merit_based,commonwealth","The Renewable Energy program at University of Toronto offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1511,Easy,67,0.86
+can-087,University of Toronto,Canada,Business Analytics,bachelors,26512,2026-01-30,English,0.44,merit_based,"The Business Analytics program at University of Toronto offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,1900,Easy,30,0.79
+can-088,University of Toronto,Canada,Business Analytics,masters,22414,2026-05-11,English,0.44,merit_based,"The Business Analytics program at University of Toronto offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",246.0,High,1557,Challenging,74,0.93
+can-089,UBC,Canada,Computer Science,bachelors,26634,2026-09-27,English,0.34,"merit_based,need_based","The Computer Science program at UBC offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",45.0,Medium,1168,Moderate,71,0.9
+can-090,UBC,Canada,Computer Science,masters,22523,2026-02-09,English,0.1,"need_based,merit_based","The Computer Science program at UBC offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1627,Challenging,55,0.76
+can-091,UBC,Canada,Data Science,bachelors,28812,2026-01-16,English,0.05,merit_based,"The Data Science program at UBC offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",290.0,Very High,2321,Moderate,51,0.9
+can-092,UBC,Canada,Data Science,masters,18801,2026-06-15,English,0.31,"need_based,merit_based","The Data Science program at UBC offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",400.0,High,1741,Challenging,34,0.82
+can-093,UBC,Canada,Renewable Energy,bachelors,33345,2026-06-11,English,0.36,"need_based,merit_based","The Renewable Energy program at UBC offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",356.0,Good,1481,Easy,31,0.72
+can-094,UBC,Canada,Renewable Energy,masters,25068,2026-05-24,English,0.13,"merit_based,need_based","The Renewable Energy program at UBC offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",483.0,Good,1254,Challenging,45,0.79
+can-095,UBC,Canada,Business Analytics,bachelors,19155,2026-03-17,English,0.23,merit_based,"The Business Analytics program at UBC offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Very High,2037,Easy,47,0.84
+can-096,UBC,Canada,Business Analytics,masters,34482,2026-01-25,English,0.31,"merit_based,need_based","The Business Analytics program at UBC offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1412,Moderate,49,0.73
+can-097,McGill University,Canada,Computer Science,bachelors,19768,2026-07-03,English,0.33,merit_based,"The Computer Science program at McGill University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Very High,1137,Moderate,24,0.91
+can-098,McGill University,Canada,Computer Science,masters,32963,2026-01-02,English,0.05,merit_based,"The Computer Science program at McGill University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,2367,Easy,66,0.88
+can-099,McGill University,Canada,Data Science,bachelors,18270,2026-08-31,English,0.36,"merit_based,need_based,commonwealth","The Data Science program at McGill University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",432.0,Good,930,Moderate,52,0.86
+can-100,McGill University,Canada,Data Science,masters,19788,2026-10-22,English,0.27,"merit_based,need_based","The Data Science program at McGill University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,2346,Challenging,47,0.86
+can-101,McGill University,Canada,Renewable Energy,bachelors,31326,2026-07-15,English,0.07,"merit_based,need_based","The Renewable Energy program at McGill University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",333.0,High,2221,Easy,36,0.88
+can-102,McGill University,Canada,Renewable Energy,masters,20131,2026-01-13,English,0.18,merit_based,"The Renewable Energy program at McGill University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1456,Easy,29,0.76
+can-103,McGill University,Canada,Business Analytics,bachelors,33243,2026-07-29,English,0.32,merit_based,"The Business Analytics program at McGill University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",467.0,High,1160,Easy,50,0.85
+can-104,McGill University,Canada,Business Analytics,masters,34290,2026-10-31,English,0.22,"commonwealth,merit_based","The Business Analytics program at McGill University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,2263,Challenging,20,0.92
+can-105,Waterloo University,Canada,Computer Science,bachelors,28894,2026-09-18,English,0.17,"merit_based,need_based,commonwealth","The Computer Science program at Waterloo University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",30.0,Medium,2231,Challenging,35,0.75
+can-106,Waterloo University,Canada,Computer Science,masters,24569,2026-08-19,English,0.27,"need_based,commonwealth,merit_based","The Computer Science program at Waterloo University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",184.0,High,2150,Easy,36,0.72
+can-107,Waterloo University,Canada,Data Science,bachelors,28796,2026-07-13,English,0.41,merit_based,"The Data Science program at Waterloo University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,High,1641,Moderate,37,0.87
+can-108,Waterloo University,Canada,Data Science,masters,15360,2026-09-06,English,0.44,"commonwealth,merit_based","The Data Science program at Waterloo University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",84.0,Medium,1355,Easy,22,0.77
+can-109,Waterloo University,Canada,Renewable Energy,bachelors,20469,2026-02-05,English,0.16,merit_based,"The Renewable Energy program at Waterloo University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",233.0,High,1375,Moderate,47,0.92
+can-110,Waterloo University,Canada,Renewable Energy,masters,21377,2026-08-29,English,0.06,"need_based,commonwealth,merit_based","The Renewable Energy program at Waterloo University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",342.0,Good,1904,Moderate,65,0.73
+can-111,Waterloo University,Canada,Business Analytics,bachelors,27088,2025-12-30,English,0.12,merit_based,"The Business Analytics program at Waterloo University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",96.0,Good,1534,Challenging,21,0.8
+can-112,Waterloo University,Canada,Business Analytics,masters,27847,2026-03-29,English,0.07,"merit_based,need_based","The Business Analytics program at Waterloo University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",310.0,Medium,1538,Moderate,72,0.93
+ger-113,TU Munich,Germany,Computer Science,bachelors,2082,2026-04-12,German,0.38,merit_based,"The Computer Science program at TU Munich offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",324.0,Good,1799,Easy,23,0.92
+ger-114,TU Munich,Germany,Computer Science,masters,2315,2026-02-03,German,0.12,"need_based,merit_based","The Computer Science program at TU Munich offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",371.0,Very High,1313,Challenging,23,0.89
+ger-115,TU Munich,Germany,Data Science,bachelors,149,2026-01-08,English,0.14,merit_based,"The Data Science program at TU Munich offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",90.0,Medium,1765,Moderate,24,0.86
+ger-116,TU Munich,Germany,Data Science,masters,1515,2026-09-11,German,0.27,"merit_based,need_based","The Data Science program at TU Munich offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,2355,Easy,65,0.9
+ger-117,TU Munich,Germany,Renewable Energy,bachelors,412,2026-06-05,English,0.07,"merit_based,need_based","The Renewable Energy program at TU Munich offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Good,2030,Moderate,65,0.91
+ger-118,TU Munich,Germany,Renewable Energy,masters,1120,2026-10-08,English,0.11,merit_based,"The Renewable Energy program at TU Munich offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,2181,Challenging,50,0.84
+ger-119,TU Munich,Germany,Business Analytics,bachelors,2720,2026-04-09,German,0.26,"need_based,merit_based","The Business Analytics program at TU Munich offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Good,1931,Challenging,31,0.82
+ger-120,TU Munich,Germany,Business Analytics,masters,860,2026-07-08,English,0.14,"need_based,merit_based","The Business Analytics program at TU Munich offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",255.0,Good,1610,Easy,41,0.93
+ger-121,RWTH Aachen,Germany,Computer Science,bachelors,2193,2026-04-16,English,0.27,"need_based,merit_based","The Computer Science program at RWTH Aachen offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",52.0,High,1794,Moderate,78,0.77
+ger-122,RWTH Aachen,Germany,Computer Science,masters,2816,2026-07-20,English,0.21,"merit_based,need_based","The Computer Science program at RWTH Aachen offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",188.0,Very High,2477,Moderate,50,0.76
+ger-123,RWTH Aachen,Germany,Data Science,bachelors,1522,2026-08-28,German,0.1,"merit_based,need_based","The Data Science program at RWTH Aachen offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",444.0,Very High,2326,Challenging,43,0.7
+ger-124,RWTH Aachen,Germany,Data Science,masters,454,2026-11-08,English,0.29,"need_based,merit_based","The Data Science program at RWTH Aachen offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",397.0,Medium,2278,Moderate,64,0.78
+ger-125,RWTH Aachen,Germany,Renewable Energy,bachelors,2439,2026-07-06,German,0.07,merit_based,"The Renewable Energy program at RWTH Aachen offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,1674,Moderate,51,0.78
+ger-126,RWTH Aachen,Germany,Renewable Energy,masters,2969,2026-03-31,English,0.17,merit_based,"The Renewable Energy program at RWTH Aachen offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1246,Moderate,49,0.82
+ger-127,RWTH Aachen,Germany,Business Analytics,bachelors,1962,2025-12-23,German,0.07,merit_based,"The Business Analytics program at RWTH Aachen offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,1134,Challenging,24,0.73
+ger-128,RWTH Aachen,Germany,Business Analytics,masters,2534,2026-02-23,English,0.33,merit_based,"The Business Analytics program at RWTH Aachen offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",346.0,Good,2353,Challenging,72,0.77
+ger-129,University of Heidelberg,Germany,Computer Science,bachelors,1640,2026-11-05,German,0.09,merit_based,"The Computer Science program at University of Heidelberg offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,2217,Moderate,68,0.85
+ger-130,University of Heidelberg,Germany,Computer Science,masters,1456,2025-12-27,German,0.17,merit_based,"The Computer Science program at University of Heidelberg offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1164,Easy,63,0.9
+ger-131,University of Heidelberg,Germany,Data Science,bachelors,123,2026-01-10,German,0.28,merit_based,"The Data Science program at University of Heidelberg offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",40.0,Medium,1579,Moderate,79,0.78
+ger-132,University of Heidelberg,Germany,Data Science,masters,2918,2026-10-14,English,0.08,merit_based,"The Data Science program at University of Heidelberg offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",475.0,Medium,2180,Easy,58,0.88
+ger-133,University of Heidelberg,Germany,Renewable Energy,bachelors,471,2026-03-01,English,0.16,merit_based,"The Renewable Energy program at University of Heidelberg offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,1287,Moderate,35,0.76
+ger-134,University of Heidelberg,Germany,Renewable Energy,masters,1906,2026-03-08,English,0.4,merit_based,"The Renewable Energy program at University of Heidelberg offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",211.0,Good,2397,Moderate,55,0.82
+ger-135,University of Heidelberg,Germany,Business Analytics,bachelors,1415,2026-04-07,German,0.37,"merit_based,need_based","The Business Analytics program at University of Heidelberg offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,High,1492,Challenging,70,0.88
+ger-136,University of Heidelberg,Germany,Business Analytics,masters,419,2026-05-19,German,0.1,"merit_based,need_based","The Business Analytics program at University of Heidelberg offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1689,Moderate,34,0.84
+ger-137,Humboldt University,Germany,Computer Science,bachelors,2402,2025-12-25,English,0.16,"merit_based,need_based","The Computer Science program at Humboldt University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",206.0,Medium,1918,Challenging,30,0.93
+ger-138,Humboldt University,Germany,Computer Science,masters,1903,2026-06-07,English,0.45,"need_based,merit_based","The Computer Science program at Humboldt University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",29.0,Good,2155,Challenging,22,0.7
+ger-139,Humboldt University,Germany,Data Science,bachelors,2487,2025-12-22,German,0.44,merit_based,"The Data Science program at Humboldt University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",203.0,High,1007,Moderate,64,0.91
+ger-140,Humboldt University,Germany,Data Science,masters,1722,2025-12-28,English,0.3,merit_based,"The Data Science program at Humboldt University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",374.0,Good,1806,Challenging,74,0.88
+ger-141,Humboldt University,Germany,Renewable Energy,bachelors,1426,2026-08-18,German,0.34,merit_based,"The Renewable Energy program at Humboldt University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",377.0,Very High,1738,Moderate,61,0.88
+ger-142,Humboldt University,Germany,Renewable Energy,masters,1232,2026-06-07,German,0.1,merit_based,"The Renewable Energy program at Humboldt University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",143.0,Good,1361,Moderate,64,0.85
+ger-143,Humboldt University,Germany,Business Analytics,bachelors,1893,2026-03-18,German,0.2,"need_based,merit_based","The Business Analytics program at Humboldt University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",401.0,Very High,1370,Challenging,43,0.76
+ger-144,Humboldt University,Germany,Business Analytics,masters,717,2026-06-14,English,0.2,merit_based,"The Business Analytics program at Humboldt University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",436.0,Good,2237,Challenging,22,0.75
+aus-145,ANU,Australia,Computer Science,bachelors,30290,2026-05-27,English,0.07,"merit_based,need_based","The Computer Science program at ANU offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",478.0,Very High,843,Challenging,77,0.94
+aus-146,ANU,Australia,Computer Science,masters,28273,2026-07-26,English,0.09,"need_based,merit_based","The Computer Science program at ANU offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",406.0,High,2304,Moderate,59,0.94
+aus-147,ANU,Australia,Data Science,bachelors,25864,2026-10-27,English,0.15,"merit_based,need_based,commonwealth","The Data Science program at ANU offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",119.0,High,835,Moderate,49,0.84
+aus-148,ANU,Australia,Data Science,masters,27815,2026-05-13,English,0.06,merit_based,"The Data Science program at ANU offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",251.0,Very High,1062,Moderate,33,0.87
+aus-149,ANU,Australia,Renewable Energy,bachelors,26792,2026-04-30,English,0.33,"need_based,commonwealth,merit_based","The Renewable Energy program at ANU offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Good,1985,Moderate,49,0.94
+aus-150,ANU,Australia,Renewable Energy,masters,39089,2026-03-31,English,0.37,"need_based,commonwealth,merit_based","The Renewable Energy program at ANU offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",487.0,Very High,896,Challenging,75,0.74
+aus-151,ANU,Australia,Business Analytics,bachelors,26553,2026-03-12,English,0.42,merit_based,"The Business Analytics program at ANU offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",461.0,Medium,2001,Easy,56,0.82
+aus-152,ANU,Australia,Business Analytics,masters,37324,2026-01-17,English,0.21,"need_based,merit_based","The Business Analytics program at ANU offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,2299,Easy,55,0.76
+aus-153,University of Melbourne,Australia,Computer Science,bachelors,40979,2026-03-20,English,0.11,"merit_based,need_based","The Computer Science program at University of Melbourne offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,1709,Easy,58,0.75
+aus-154,University of Melbourne,Australia,Computer Science,masters,42254,2026-03-23,English,0.45,merit_based,"The Computer Science program at University of Melbourne offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",264.0,High,1654,Challenging,24,0.84
+aus-155,University of Melbourne,Australia,Data Science,bachelors,42636,2026-09-08,English,0.18,merit_based,"The Data Science program at University of Melbourne offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",361.0,Very High,1836,Moderate,60,0.8
+aus-156,University of Melbourne,Australia,Data Science,masters,44718,2026-07-16,English,0.41,merit_based,"The Data Science program at University of Melbourne offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",135.0,Medium,1155,Challenging,80,0.92
+aus-157,University of Melbourne,Australia,Renewable Energy,bachelors,40363,2026-01-11,English,0.39,"need_based,commonwealth,merit_based","The Renewable Energy program at University of Melbourne offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",411.0,High,1727,Easy,74,0.9
+aus-158,University of Melbourne,Australia,Renewable Energy,masters,25516,2026-06-08,English,0.28,"need_based,merit_based","The Renewable Energy program at University of Melbourne offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1403,Moderate,15,0.79
+aus-159,University of Melbourne,Australia,Business Analytics,bachelors,32036,2026-10-21,English,0.14,"merit_based,need_based","The Business Analytics program at University of Melbourne offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",127.0,Medium,2039,Moderate,66,0.95
+aus-160,University of Melbourne,Australia,Business Analytics,masters,42230,2026-05-14,English,0.05,"commonwealth,merit_based","The Business Analytics program at University of Melbourne offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",94.0,Good,973,Challenging,71,0.74
+aus-161,UNSW,Australia,Computer Science,bachelors,28093,2026-10-20,English,0.16,"merit_based,need_based","The Computer Science program at UNSW offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",135.0,High,1168,Easy,47,0.83
+aus-162,UNSW,Australia,Computer Science,masters,44373,2026-07-03,English,0.08,merit_based,"The Computer Science program at UNSW offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",437.0,High,1473,Moderate,76,0.84
+aus-163,UNSW,Australia,Data Science,bachelors,37064,2026-02-22,English,0.16,"merit_based,commonwealth","The Data Science program at UNSW offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",326.0,High,1290,Challenging,65,0.72
+aus-164,UNSW,Australia,Data Science,masters,39951,2026-02-21,English,0.41,"need_based,merit_based","The Data Science program at UNSW offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,2286,Easy,43,0.84
+aus-165,UNSW,Australia,Renewable Energy,bachelors,42791,2025-12-29,English,0.28,merit_based,"The Renewable Energy program at UNSW offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,High,2462,Easy,22,0.75
+aus-166,UNSW,Australia,Renewable Energy,masters,34799,2026-06-19,English,0.08,"need_based,commonwealth,merit_based","The Renewable Energy program at UNSW offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",23.0,Good,1529,Easy,71,0.94
+aus-167,UNSW,Australia,Business Analytics,bachelors,37249,2026-07-09,English,0.37,"need_based,commonwealth,merit_based","The Business Analytics program at UNSW offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",288.0,Very High,2298,Easy,45,0.93
+aus-168,UNSW,Australia,Business Analytics,masters,33054,2026-10-23,English,0.44,"commonwealth,merit_based","The Business Analytics program at UNSW offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,2230,Challenging,55,0.84
+aus-169,Monash University,Australia,Computer Science,bachelors,36146,2026-03-14,English,0.22,merit_based,"The Computer Science program at Monash University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",472.0,Very High,1506,Easy,20,0.75
+aus-170,Monash University,Australia,Computer Science,masters,44778,2026-10-10,English,0.22,merit_based,"The Computer Science program at Monash University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,1215,Moderate,41,0.93
+aus-171,Monash University,Australia,Data Science,bachelors,37995,2026-05-30,English,0.24,merit_based,"The Data Science program at Monash University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,High,1632,Moderate,42,0.71
+aus-172,Monash University,Australia,Data Science,masters,30247,2026-02-14,English,0.28,merit_based,"The Data Science program at Monash University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",478.0,Medium,2119,Easy,77,0.89
+aus-173,Monash University,Australia,Renewable Energy,bachelors,34845,2026-02-05,English,0.38,merit_based,"The Renewable Energy program at Monash University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Good,2093,Moderate,66,0.88
+aus-174,Monash University,Australia,Renewable Energy,masters,27917,2025-12-23,English,0.38,merit_based,"The Renewable Energy program at Monash University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,938,Easy,66,0.79
+aus-175,Monash University,Australia,Business Analytics,bachelors,29029,2025-12-28,English,0.19,merit_based,"The Business Analytics program at Monash University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",305.0,Very High,1487,Easy,54,0.92
+aus-176,Monash University,Australia,Business Analytics,masters,34688,2026-05-20,English,0.27,merit_based,"The Business Analytics program at Monash University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,1526,Challenging,33,0.84
+net-177,TU Delft,Netherlands,Computer Science,bachelors,18249,2026-09-30,Dutch,0.2,merit_based,"The Computer Science program at TU Delft offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",147.0,Good,977,Easy,15,0.91
+net-178,TU Delft,Netherlands,Computer Science,masters,9815,2026-03-22,English,0.19,"merit_based,need_based","The Computer Science program at TU Delft offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,1555,Moderate,43,0.78
+net-179,TU Delft,Netherlands,Data Science,bachelors,12453,2026-06-26,English,0.42,merit_based,"The Data Science program at TU Delft offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",136.0,Good,2472,Easy,78,0.71
+net-180,TU Delft,Netherlands,Data Science,masters,18283,2026-10-17,Dutch,0.43,merit_based,"The Data Science program at TU Delft offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",225.0,Good,1537,Easy,73,0.78
+net-181,TU Delft,Netherlands,Renewable Energy,bachelors,10341,2026-03-14,Dutch,0.05,"need_based,merit_based","The Renewable Energy program at TU Delft offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",498.0,Very High,1729,Easy,18,0.86
+net-182,TU Delft,Netherlands,Renewable Energy,masters,13864,2026-08-24,English,0.34,"merit_based,need_based","The Renewable Energy program at TU Delft offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",250.0,High,1849,Easy,53,0.85
+net-183,TU Delft,Netherlands,Business Analytics,bachelors,10760,2026-02-19,English,0.08,"merit_based,need_based","The Business Analytics program at TU Delft offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Very High,2177,Easy,78,0.76
+net-184,TU Delft,Netherlands,Business Analytics,masters,8941,2026-08-22,Dutch,0.43,merit_based,"The Business Analytics program at TU Delft offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,947,Moderate,52,0.84
+net-185,University of Amsterdam,Netherlands,Computer Science,bachelors,11273,2026-01-31,Dutch,0.27,"merit_based,need_based","The Computer Science program at University of Amsterdam offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",327.0,High,1485,Moderate,28,0.83
+net-186,University of Amsterdam,Netherlands,Computer Science,masters,17386,2026-10-16,English,0.31,merit_based,"The Computer Science program at University of Amsterdam offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,1477,Easy,49,0.82
+net-187,University of Amsterdam,Netherlands,Data Science,bachelors,9292,2026-02-25,Dutch,0.15,merit_based,"The Data Science program at University of Amsterdam offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",374.0,Good,1742,Challenging,35,0.77
+net-188,University of Amsterdam,Netherlands,Data Science,masters,15612,2026-07-09,Dutch,0.07,merit_based,"The Data Science program at University of Amsterdam offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",408.0,High,1508,Easy,69,0.83
+net-189,University of Amsterdam,Netherlands,Renewable Energy,bachelors,16718,2026-02-08,Dutch,0.22,merit_based,"The Renewable Energy program at University of Amsterdam offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",89.0,High,2384,Challenging,41,0.9
+net-190,University of Amsterdam,Netherlands,Renewable Energy,masters,18556,2026-01-22,English,0.09,merit_based,"The Renewable Energy program at University of Amsterdam offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1555,Moderate,15,0.94
+net-191,University of Amsterdam,Netherlands,Business Analytics,bachelors,17795,2026-07-27,English,0.17,merit_based,"The Business Analytics program at University of Amsterdam offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",479.0,Good,2073,Challenging,65,0.88
+net-192,University of Amsterdam,Netherlands,Business Analytics,masters,19801,2025-12-23,English,0.32,merit_based,"The Business Analytics program at University of Amsterdam offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",38.0,High,1056,Moderate,53,0.83
+net-193,Eindhoven University,Netherlands,Computer Science,bachelors,15965,2026-11-01,Dutch,0.44,merit_based,"The Computer Science program at Eindhoven University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",147.0,Very High,1083,Easy,70,0.78
+net-194,Eindhoven University,Netherlands,Computer Science,masters,11039,2026-03-25,Dutch,0.09,"merit_based,need_based","The Computer Science program at Eindhoven University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",154.0,Very High,1041,Moderate,61,0.91
+net-195,Eindhoven University,Netherlands,Data Science,bachelors,10037,2026-10-26,Dutch,0.2,merit_based,"The Data Science program at Eindhoven University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",230.0,Good,2458,Easy,79,0.79
+net-196,Eindhoven University,Netherlands,Data Science,masters,19501,2026-06-24,Dutch,0.2,merit_based,"The Data Science program at Eindhoven University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,2291,Challenging,51,0.8
+net-197,Eindhoven University,Netherlands,Renewable Energy,bachelors,14799,2026-06-15,English,0.28,merit_based,"The Renewable Energy program at Eindhoven University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",128.0,Very High,1259,Moderate,38,0.83
+net-198,Eindhoven University,Netherlands,Renewable Energy,masters,8547,2026-03-10,Dutch,0.09,"merit_based,need_based","The Renewable Energy program at Eindhoven University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",498.0,High,1481,Challenging,55,0.93
+net-199,Eindhoven University,Netherlands,Business Analytics,bachelors,17570,2026-08-26,Dutch,0.43,"need_based,merit_based","The Business Analytics program at Eindhoven University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",46.0,Good,1927,Challenging,29,0.94
+net-200,Eindhoven University,Netherlands,Business Analytics,masters,14492,2026-05-21,Dutch,0.29,"need_based,merit_based","The Business Analytics program at Eindhoven University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,1851,Challenging,49,0.83
+net-201,Leiden University,Netherlands,Computer Science,bachelors,16832,2026-03-09,Dutch,0.44,"merit_based,need_based","The Computer Science program at Leiden University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",77.0,High,1093,Moderate,31,0.9
+net-202,Leiden University,Netherlands,Computer Science,masters,13348,2025-12-23,English,0.11,"merit_based,need_based","The Computer Science program at Leiden University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,1114,Moderate,64,0.83
+net-203,Leiden University,Netherlands,Data Science,bachelors,8596,2026-08-18,English,0.16,merit_based,"The Data Science program at Leiden University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",234.0,High,2030,Moderate,66,0.84
+net-204,Leiden University,Netherlands,Data Science,masters,15870,2026-02-12,English,0.37,merit_based,"The Data Science program at Leiden University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",403.0,Medium,1733,Moderate,35,0.85
+net-205,Leiden University,Netherlands,Renewable Energy,bachelors,15440,2026-02-28,Dutch,0.34,merit_based,"The Renewable Energy program at Leiden University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Very High,2330,Moderate,43,0.76
+net-206,Leiden University,Netherlands,Renewable Energy,masters,19328,2026-09-26,English,0.42,merit_based,"The Renewable Energy program at Leiden University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,1455,Easy,66,0.8
+net-207,Leiden University,Netherlands,Business Analytics,bachelors,19642,2025-12-30,Dutch,0.18,"need_based,merit_based","The Business Analytics program at Leiden University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,High,1967,Moderate,45,0.88
+net-208,Leiden University,Netherlands,Business Analytics,masters,14303,2025-12-19,Dutch,0.11,merit_based,"The Business Analytics program at Leiden University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,2068,Moderate,28,0.73
+swe-209,KTH Royal Institute,Sweden,Computer Science,bachelors,9604,2026-09-06,English,0.21,merit_based,"The Computer Science program at KTH Royal Institute offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",129.0,Very High,1201,Easy,20,0.82
+swe-210,KTH Royal Institute,Sweden,Computer Science,masters,10762,2026-01-06,Swedish,0.24,"need_based,merit_based","The Computer Science program at KTH Royal Institute offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",27.0,Very High,880,Moderate,70,0.92
+swe-211,KTH Royal Institute,Sweden,Data Science,bachelors,12155,2026-08-23,Swedish,0.11,"need_based,merit_based","The Data Science program at KTH Royal Institute offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,934,Moderate,72,0.94
+swe-212,KTH Royal Institute,Sweden,Data Science,masters,11583,2026-07-25,English,0.43,"merit_based,need_based","The Data Science program at KTH Royal Institute offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Medium,2038,Easy,47,0.85
+swe-213,KTH Royal Institute,Sweden,Renewable Energy,bachelors,5443,2026-02-11,English,0.08,"need_based,merit_based","The Renewable Energy program at KTH Royal Institute offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",196.0,Very High,1532,Moderate,48,0.9
+swe-214,KTH Royal Institute,Sweden,Renewable Energy,masters,639,2026-11-15,English,0.27,"need_based,merit_based","The Renewable Energy program at KTH Royal Institute offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Good,2386,Moderate,33,0.79
+swe-215,KTH Royal Institute,Sweden,Business Analytics,bachelors,3003,2025-12-18,Swedish,0.43,"merit_based,need_based","The Business Analytics program at KTH Royal Institute offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",27.0,Very High,2032,Moderate,80,0.9
+swe-216,KTH Royal Institute,Sweden,Business Analytics,masters,9740,2026-06-04,English,0.15,"need_based,merit_based","The Business Analytics program at KTH Royal Institute offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,1042,Moderate,46,0.84
+swe-217,Lund University,Sweden,Computer Science,bachelors,13961,2026-08-25,English,0.34,"merit_based,need_based","The Computer Science program at Lund University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",189.0,Medium,1399,Challenging,62,0.8
+swe-218,Lund University,Sweden,Computer Science,masters,14728,2026-04-26,Swedish,0.29,merit_based,"The Computer Science program at Lund University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",261.0,High,1058,Challenging,70,0.83
+swe-219,Lund University,Sweden,Data Science,bachelors,14275,2026-03-22,English,0.17,merit_based,"The Data Science program at Lund University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",85.0,Good,1204,Challenging,62,0.9
+swe-220,Lund University,Sweden,Data Science,masters,3896,2026-09-12,Swedish,0.44,merit_based,"The Data Science program at Lund University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",204.0,Good,2386,Challenging,45,0.87
+swe-221,Lund University,Sweden,Renewable Energy,bachelors,2398,2026-04-14,Swedish,0.24,merit_based,"The Renewable Energy program at Lund University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,High,843,Easy,35,0.95
+swe-222,Lund University,Sweden,Renewable Energy,masters,13314,2026-06-22,English,0.07,merit_based,"The Renewable Energy program at Lund University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",373.0,High,1331,Moderate,66,0.93
+swe-223,Lund University,Sweden,Business Analytics,bachelors,10570,2026-08-31,Swedish,0.35,merit_based,"The Business Analytics program at Lund University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",259.0,Very High,1457,Easy,69,0.92
+swe-224,Lund University,Sweden,Business Analytics,masters,833,2026-08-22,Swedish,0.26,merit_based,"The Business Analytics program at Lund University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",338.0,High,1023,Challenging,41,0.9
+swe-225,Uppsala University,Sweden,Computer Science,bachelors,13015,2026-03-02,English,0.29,merit_based,"The Computer Science program at Uppsala University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,2232,Challenging,62,0.86
+swe-226,Uppsala University,Sweden,Computer Science,masters,866,2026-04-07,Swedish,0.36,merit_based,"The Computer Science program at Uppsala University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,2496,Moderate,15,0.84
+swe-227,Uppsala University,Sweden,Data Science,bachelors,14295,2026-11-03,Swedish,0.37,merit_based,"The Data Science program at Uppsala University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",95.0,Very High,2466,Moderate,17,0.72
+swe-228,Uppsala University,Sweden,Data Science,masters,7219,2026-06-29,Swedish,0.26,merit_based,"The Data Science program at Uppsala University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",302.0,Good,2495,Easy,15,0.87
+swe-229,Uppsala University,Sweden,Renewable Energy,bachelors,13393,2026-06-14,Swedish,0.31,merit_based,"The Renewable Energy program at Uppsala University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",122.0,Medium,863,Moderate,59,0.86
+swe-230,Uppsala University,Sweden,Renewable Energy,masters,8305,2026-07-15,English,0.27,merit_based,"The Renewable Energy program at Uppsala University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,High,1544,Challenging,80,0.85
+swe-231,Uppsala University,Sweden,Business Analytics,bachelors,12667,2026-06-22,Swedish,0.13,merit_based,"The Business Analytics program at Uppsala University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes foundational skills
+                    and prepares graduates for successful careers.
+
+                    Entry requirements: High school diploma with strong grades in relevant subjects.
+
+                    Career prospects: Graduates typically find positions in entry to mid-level positions across various industries.",,Medium,930,Easy,64,0.76
+swe-232,Uppsala University,Sweden,Business Analytics,masters,9422,2026-07-06,English,0.12,"need_based,merit_based","The Business Analytics program at Uppsala University offers a cutting-edge curriculum focusing on
+                    theoretical foundations and practical applications. Students benefit from world-class
+                    faculty, state-of-the-art research facilities, and strong industry connections.
+                    The program emphasizes research methodology
+                    and prepares graduates for advanced research or industry leadership.
+
+                    Entry requirements: Bachelor degree with 2:1 or equivalent, relevant experience preferred.
+
+                    Career prospects: Graduates typically find positions in senior roles at tech companies, research institutions, or pursue PhD studies.",,Very High,2419,Challenging,20,0.76
